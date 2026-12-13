@@ -1,0 +1,74 @@
+{
+  "pages": [
+    {
+      "id": "mittens",
+      "title": "털장갑",
+      "level": 0,
+      "file": "2026-12-06/mittens.png",
+      "added": "2026-12-06"
+    },
+    {
+      "id": "presents",
+      "title": "선물 상자",
+      "level": 0,
+      "file": "2026-12-06/presents.png",
+      "added": "2026-12-06"
+    },
+    {
+      "id": "polar_bear",
+      "title": "북극곰과 이글루",
+      "level": 1,
+      "file": "2026-12-06/polar_bear.png",
+      "added": "2026-12-06"
+    },
+    {
+      "id": "cocoa",
+      "title": "따뜻한 코코아",
+      "level": 1,
+      "file": "2026-12-06/cocoa.png",
+      "added": "2026-12-06"
+    },
+    {
+      "id": "snow_village",
+      "title": "눈 오는 마을",
+      "level": 2,
+      "file": "2026-12-06/snow_village.png",
+      "added": "2026-12-06"
+    },
+    {
+      "id": "hedgehog",
+      "title": "아기 고슴도치",
+      "level": 0,
+      "file": "2026-12-11/hedgehog.png",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "balloons",
+      "title": "풍선 다발",
+      "level": 0,
+      "file": "2026-12-11/balloons.png",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "snow_fox",
+      "title": "눈 숲 여우",
+      "level": 1,
+      "file": "2026-12-11/snow_fox.png",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "tea_party",
+      "title": "찻잔 파티",
+      "level": 1,
+      "file": "2026-12-11/tea_party.png",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "snow_mandala",
+      "title": "눈꽃 만다라",
+      "level": 2,
+      "file": "2026-12-11/snow_mandala.png",
+      "added": "2026-12-11"
+    }
+  ]
+}
